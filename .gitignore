@@ -1,0 +1,13 @@
+# Compiled files
+*.exe
+*.obj
+*.dll
+*.o
+
+# Build files
+build/
+*.out
+
+# IDE
+.vscode
+.vs
